@@ -36,4 +36,3 @@ crypto.pbkdf2("secret", "salt", 10000, 64, "sha512", (err, key) => {
 });
 
 console.log("9. script ends");
-console.log("stop");
